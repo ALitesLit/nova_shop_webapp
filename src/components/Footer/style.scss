@@ -1,0 +1,32 @@
+@import "../../shared/variables.scss";
+
+.footer {
+    background-color: $nav-background;
+
+    width: 100vw;
+    height: 50px;
+
+    position: fixed;
+    bottom: 0px;
+    z-index: 10;
+
+    .footer-content {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        
+        height: 50px;
+        width: 100%;
+
+        img {
+            width: 35px;
+            height: 35px;
+            cursor: pointer;
+        }
+    }
+
+    button {
+        background-color: transparent;
+        border: none;
+    }
+}

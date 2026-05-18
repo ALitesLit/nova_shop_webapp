@@ -1,0 +1,65 @@
+.banner__help {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 60px;
+
+    section {
+        margin: 0px 2vw;
+    }
+
+    h1 {
+        text-align: center;
+    }
+
+    h4 {
+        margin-bottom: -5px;
+    }
+
+    p {
+        text-indent: 10px;
+    }
+
+    a {
+        all: inherit;
+    }
+
+    .publicsh__social {
+        display: flex;
+        gap: 5px;
+        width: 100%;
+
+        a {
+            div {
+                width: 100%;
+                height: 30px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                border-radius: 5px;
+                font: 500 18px Ubuntu;
+                color: white;
+            }
+        }
+        
+        .publicsh__social-tg {
+            background-color: aqua;
+        }
+
+        .publicsh__social-email {
+            background-color: red;
+        }
+
+        .icon-social {
+            width: 20px;
+            height: 20px;
+
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+
+            margin-right: 5px;
+        }
+    }
+}

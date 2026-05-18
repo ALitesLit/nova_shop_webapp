@@ -1,0 +1,230 @@
+@import "../../shared/variables.scss";
+
+.footer {
+    position: fixed;
+    bottom: 0px;
+    z-index: 15;
+}
+
+.item__page-main {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 15px;
+    overflow: hidden;
+
+    .item__page-top {
+        width: 100%;
+        position: absolute;
+        margin: 1px;
+        display: flex;
+        align-items: center;
+        font: 100 13px Ubuntu;
+        
+        .top {
+            width: 85%;
+            overflow: hidden;
+            color: white;
+            display: flex;
+            gap: 2px;
+            margin-top: 3px;
+
+            * {
+                border-radius: 5px;
+                padding: 0px 2px;
+                height: 15px;
+            }
+
+            .top-inside {
+                background-color: red;
+            }
+
+            .top-discont {
+                background-color: red;
+            }
+
+            .top-vip {
+                background-color: $vip;
+            }
+        }
+
+        .top-right {
+            width: 100%;
+            position: absolute;
+            display: flex;
+            justify-content: center;
+            right: -40%;
+            top: 0px;
+            z-index: 5;
+
+            .favourite-btn {
+                width: 25px;
+                height: 25px;
+                margin: 0px;
+    
+                background-position: center;
+                background-size: cover;
+                background-color: transparent;
+                border: none;
+            }
+        }
+    }
+
+
+    .item__page-img-content {
+        max-width: 450px;
+        width: 100%;
+        position: relative;
+        margin: 0px auto;
+    }
+
+
+    .item__page-img {
+        width: 100%;
+        height: 250px;
+
+        background-position: center;
+        background-size: cover;
+    }
+
+
+    .button__group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1px;
+        row-gap: 10px;
+        justify-content: space-evenly;
+
+        button {
+            background-color: white;
+            border: 3px solid black;
+            border-radius: 5px;
+            cursor: pointer;
+            
+            height: 30px;
+            min-width: 20vw;
+            padding: 0px 10px;
+        }
+    }
+
+
+    .info__card-info {
+        .info__card-prices {
+            margin-top: -25px;
+            display: inline-flex;
+            width: 100%;
+            gap: 10px;
+            align-items: end;
+
+            .info__card-price {
+                font: 400 30px Ubuntu;
+                color: black;
+                text-align: center;
+                resize: none;
+                height: 18px;
+            }
+
+            .info__card-last-price {
+                font: 200 18px Ubuntu;
+                color: gray;
+                text-decoration: line-through;
+                height: 18px;
+            }
+
+            .red {
+                color: red;
+            }
+        }
+
+
+        .info__card-name {
+            font: 400 20px Ubuntu;
+
+            p {
+                width: 100%;
+                max-width: 100vw;
+                word-break: break-all;
+            }
+
+            .nova_vetrina {
+                font: 300 15px Ubuntu;
+                background-color: aliceblue;
+                word-break: normal;
+            }
+        }
+    }
+
+
+    .item__page-button-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+        row-gap: 10px;
+        justify-content: space-evenly;
+
+        button {
+            width: 45%;
+            min-height: 30px;
+            max-width: 300px;
+            cursor: pointer;
+
+            border: none;
+            border-radius: 5px;
+        }
+
+        .aboute {
+            width: calc(100% - 15px);
+        }
+
+        .active {
+            background-color: black;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    }
+
+
+    .item__page-description {
+        margin-top: -30px;
+
+        position: relative;
+        
+        p {
+            height: 100px;
+            word-break: normal;
+            text-indent: 10px;
+            text-overflow: ellipsis;
+            white-space: wrap;
+            overflow: hidden;
+        }
+
+        .kak_nazvat_tebya {
+            position: relative;
+        }
+
+        .paragraph::after {
+            content: '';
+            position: absolute;
+            bottom: 0px;
+            left: 0px;
+            width: 100%;
+            height: 80px;
+            background: linear-gradient(to bottom, rgba(255,255,255,0), #FFF);
+        }
+
+        button {
+            position: relative;
+            display: flex;
+            align-items: center;
+            height: 15px;
+            width: 100%;
+            justify-content: start;
+            gap: 5px;
+            background-color: transparent;
+            border: none;
+            font: 200 14px Ubuntu;
+        }
+    }
+}

@@ -1,0 +1,51 @@
+@import "../../shared/variables.scss";
+
+.search__entry {
+    width: 97%;
+    max-width: 450px;
+    display: flex;
+    align-items: center;
+    position: relative;
+
+    .search__input {
+        width: 90%;
+        height: 35px;
+
+        padding: 0px 9%;
+        padding-right: 60px;
+        
+        background-color: $search;
+        border: none;
+        border-radius: 15px;
+        color: white;
+        outline:none;
+    
+        &::placeholder {
+            margin: 0px 2px;
+        }
+    }
+
+    // .search__entry-icon {
+    //     background-image: url("../../assets/svg/search.svg");
+    //     background-position: center;
+    //     background-repeat: no-repeat;
+    //     background-size: contain;
+
+    //     position: absolute;
+    //     top: 16px;
+    //     left: 4px;
+
+    //     width: 15px;
+    //     height: 15px;
+    // }
+
+    .search__entry-btn {
+        position: absolute;
+        right: 5px;
+        top: auto;
+        border-radius: 5px;
+        border: none;
+        font: 100 13px Ubuntu;
+        height: 25px;
+    }
+}

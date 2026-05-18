@@ -1,0 +1,35 @@
+.catalog-wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    padding-bottom: 30px;
+
+    font: 100 20px Ubuntu;
+    text-align: center;
+
+    .catalog-header {
+        font: 400 35px Ubuntu;
+    }
+
+    .catalog-header-category {
+        font: 400 25px Ubuntu;
+    }
+
+    ul {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin: -10px 0px 20px;
+        width: calc(100% - 30px);
+        padding: 0px 15px;
+        text-align: center;
+        row-gap: 10px;
+
+        li {
+            border-bottom: 1px solid gray;
+        }
+    }
+}

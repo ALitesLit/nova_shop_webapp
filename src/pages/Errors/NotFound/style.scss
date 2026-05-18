@@ -1,0 +1,27 @@
+.not__found {
+    width: 100%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .not__found-content {
+        position: relative;
+        bottom: 15vh;
+        display: flex;
+        flex-direction: column;
+
+        text-align: center;
+        opacity: 50%;
+
+        h1 {
+            font: 500 5rem Ubuntu;
+
+            margin-bottom: 0px;
+        }
+        
+        p {
+            font: 100 0.8rem Ubuntu;
+        }
+    }
+}

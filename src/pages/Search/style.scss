@@ -1,0 +1,78 @@
+@import "../../shared/variables.scss";
+
+.search__page {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.search__result {
+    width: 100%;
+    word-wrap: break-word;
+    white-space: pre-line;
+}
+
+.search__navigate-group {
+    display: flex;
+    justify-content: space-around;
+    gap: 5px;
+
+    width: 100%;
+    height: 40px;
+
+    button {
+        width: 50%;
+        max-width: 450px;
+
+        border-radius: 5px;
+        border: none;
+        font: 200 15px Ubuntu;
+    }
+}
+
+.search_section {
+    position: relative;
+    min-height: 30px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.search {
+    width: 100%;
+    min-height: 50px;
+    z-index: 7;
+    position: fixed;
+    top: 0px;
+    margin: 0px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: $nav-background;
+    left: 0px;
+}
+
+.item__list {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    justify-content: space-around;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    -ms-flex-wrap: wrap;
+    -webkit-flex-wrap: wrap;
+    flex-wrap: wrap;
+    gap: 15px;
+    row-gap: 15px;
+    width: 100%;
+    
+    @media screen and (max-width: 1024px) {
+        row-gap: 5px;
+        gap: 3px;
+    }
+}

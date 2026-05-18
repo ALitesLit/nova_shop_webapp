@@ -1,0 +1,136 @@
+@import "../../shared/variables.scss";
+
+
+.profile_navigation {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    ul {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        justify-content: center;
+
+        li {
+            width: 95%;
+            height: 24px;
+
+            font: 400 20px Ubuntu;
+            border-bottom: 1px solid black;
+            cursor: pointer;
+
+            @media screen and (hover: hover) {
+                &:hover {
+                    transition: 0.3s;
+                    border-color: $color-blue;
+                    color: $color-blue;
+                }
+            }
+        }
+
+
+        .red {
+            border-color: red;
+            color: red;
+
+            @media screen and (hover: hover) {
+                &:hover {
+                    transition: 0.3s;
+                    border-color: rgb(163, 2, 2);
+                    color: rgb(163, 3, 3);
+                }
+            }
+        }
+    }
+}
+
+
+.info__profile {
+    border-radius: 5px;
+    background-color: $main-items-background;
+
+    padding: 10px 0px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+
+    .info__profile-info {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        height: 70px;
+
+        .info__profile-left {
+            display: flex;
+            align-items: center;
+
+            .info__profile-img {
+                background-color: gray;
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                border-radius: 50%;
+
+                width: 55px;
+                height: 55px;
+            }
+        }
+
+        .info__profile-right {
+            display: flex;
+            flex-direction: column;
+            row-gap: -100px;
+            max-width: 70%;
+
+            h3 {
+                color: $color-blue;
+                font: 400 20px Ubuntu;
+            }
+
+            p {
+                font: 100 12px Ubuntu;
+                align-items: center;
+                gap: 3px;
+
+                display: flex;
+                
+                height: 15px;
+
+                img {
+                    width: 14px;
+                    height: 14px;
+                }
+            }
+            
+            * {
+                width: 100%;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                margin-top: 0em;
+                margin-bottom: -0em;
+                white-space: nowrap; 
+            }
+        }
+    }
+    
+    .info__profile-buttons {
+        display: flex;
+        justify-content: space-evenly;
+        margin-top: 10px;
+
+        button {
+            min-width: 120px;
+            height: 30px;
+
+            background-color: transparent;
+            border: 3px solid black;
+            border-radius: 5px;
+
+            color: black;
+        }
+    }
+}

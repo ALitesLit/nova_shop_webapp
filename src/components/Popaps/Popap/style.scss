@@ -1,0 +1,81 @@
+@import "../../../shared/variables.scss";
+
+.popap {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(30, 30, 30, 0.8);
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: none;
+    -webkit-box-pack: center;
+    -webkit-justify-content: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+    overflow-y: scroll;
+    -webkit-transition: 0.4s;
+    -o-transition: 0.4s;
+    transition: 0.4s;
+    .popap-wrapper {
+      // margin: 0px 15px 100px;
+      max-width: 600px;
+      width: 97%;
+      height: -webkit-fit-content;
+      height: -moz-fit-content;
+      height: fit-content;
+      background: $popap;
+      border-radius: 15px;
+      position: relative;
+      z-index: 10;
+      .popap-close {
+        position: absolute;
+        right: -37px;
+        top: -33px;
+        width: 37px;
+        height: 37px;
+        border: 0;
+        z-index: 20;
+        background-color: unset;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: center;
+        -webkit-justify-content: center;
+        -ms-flex-pack: center;
+        justify-content: center;
+        -webkit-box-align: center;
+        -webkit-align-items: center;
+        -ms-flex-align: center;
+        align-items: center;
+        cursor: pointer;
+
+        background-image: url("../../../assets/svg/close.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: center;
+
+        @media screen and (max-width: 1024px) {
+          right: 5%;
+          top: 5%;
+          width: 20px;
+          height: 20px;
+        }
+      }
+      .popap-content {
+        width: 100%;
+        height: 100%;
+      }
+    }
+  }
+  
+  .active {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    pointer-events: all;
+  }
+  

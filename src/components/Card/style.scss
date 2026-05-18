@@ -1,0 +1,144 @@
+@import "../../shared/variables.scss";
+
+.item__card {
+    width: 47%;
+    max-width: 200px;
+    min-height: 300px;
+    background-color: $main-items-background;
+    border-radius: 5px;
+    border: 2px solid black;
+    overflow: hidden;
+    position: relative;
+
+    .item__card-top {
+        width: 100%;
+        position: absolute;
+        margin: 1px;
+        display: flex;
+        align-items: center;
+        font: 100 13px Ubuntu;
+        
+        .top {
+            width: 85%;
+            overflow: hidden;
+            color: white;
+            display: flex;
+            gap: 2px;
+            margin-top: 3px;
+
+            * {
+                border-radius: 5px;
+                padding: 0px 2px;
+                height: 15px;
+            }
+
+            .top-inside {
+                background-color: red;
+            }
+
+            .top-discont {
+                background-color: red;
+            }
+
+            .top-vip {
+                background-color: $vip;
+            }
+        }
+
+        .top-right {
+            width: 100%;
+            position: absolute;
+            display: flex;
+            justify-content: center;
+            right: -40%;
+            top: 0px;
+            z-index: 5;
+        }
+    }
+
+    .item__card-content {
+        cursor: pointer;
+    }
+
+    .item__card-img {
+        width: 100%;
+        height: 104px;
+        background-color: $back__img;
+        border-bottom: 1px solid black;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .item__card-info {
+        width: 95%;
+        overflow: hidden;
+        margin: 0px auto;
+        font: 400 15px Ubuntu;
+        flex-direction: column;
+        display: flex;
+        row-gap: -40px;
+        justify-content: center;
+
+        .item__card-name {
+            color: $color-blue;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+            text-align: center;
+
+            width: 100%;
+        }
+
+        .item__card-prices {
+            margin-top: -25px;
+            display: inline-flex;
+            width: 100%;
+            justify-content: center;
+            gap: 5px;
+            align-items: end;
+
+            .item__card-price {
+                font: 400 17px Ubuntu;
+                color: black;
+                text-align: center;
+                resize: none;
+                height: 18px;
+            }
+
+            .item__card-last-price {
+                font: 200 10px Ubuntu;
+                color: gray;
+                text-decoration: line-through;
+                height: 18px;
+            }
+
+            .red {
+                color: red;
+            }
+        }
+    }
+
+    .bottom__info {
+        position: absolute;
+        bottom: 0px;
+        right: 0px;
+        display: flex;
+        width: 100%;
+        padding: 2.5%;
+        justify-content: center;
+
+        font: 100 8px Ubuntu;
+
+        * {
+            width: 45%;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+        }
+
+        .bottom__info-name {
+            text-align: end;
+        }
+    }
+}

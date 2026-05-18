@@ -1,0 +1,32 @@
+.nova__product-main {
+    .nova__product-banner {
+        background-image: url("../../../assets/svg/banner-transpend.svg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-clip: border-box;
+        background-position: center;
+        
+        width: 95%;
+        height: 50px;
+
+        margin: 0px auto;
+        margin-top: 30px;
+    }
+
+    section {
+        margin: 0px 2vw;
+
+        h3 {
+            font: 500 18px Ubuntu;
+        }
+
+        p {
+            font: 300 16px Ubuntu;
+            text-indent: 10px;
+        }
+
+        b {
+            font: 500 16px Ubuntu;
+        }
+    }
+}

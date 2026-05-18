@@ -1,0 +1,47 @@
+@import "../../../../shared/variables.scss";
+
+.adds-content {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+
+    .adds-banner {
+        height: 155px;
+    }
+
+    * {
+        background-color: $main-items-background;
+        border-radius: 5px;
+
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .empty-adds {
+        display: grid;
+        justify-content: center;
+        align-items: center;
+        height: 120px;
+        padding: 0px auto;
+        padding-bottom: 35px;
+
+        font: 400 20px Ubuntu;
+
+        img {
+            width: 60px;
+            height: 60px;
+
+            margin: 0px auto;
+            margin-top: -15px;
+        }
+
+        button {
+            margin-top: 10px;
+            border: none;
+            background-color: $nav-background;
+            color: white;
+            height: 25px;
+            border-radius: 5px;
+        }
+    }
+}
